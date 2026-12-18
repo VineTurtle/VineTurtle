@@ -50,7 +50,7 @@
 | **[Java-PDF-Scanner-Enhancer](https://github.com/VineTurtle/Java-PDF-Scanner-Enhancer)** | 扫描版 PDF 逐页转图，按页面类型分别增强 | Java + OpenCV |
 | **[GrapeLeafi](https://github.com/VineTurtle/GrapeLeafi)** | 静态粉丝站 | HTML / CSS |
 
-> 其它实验（VineToolbox、VinePlan、治世等）暂时保持私有。
+> 其它实验（VineToolbox、VinePlan、VineSinitic 等）已归入组织的私有仓库。
 
 ## 🇹🇼 繁體中文
 
@@ -85,7 +85,7 @@
 | **[Java-PDF-Scanner-Enhancer](https://github.com/VineTurtle/Java-PDF-Scanner-Enhancer)** | 掃描版 PDF 逐頁轉圖，依頁面類型分別增強 | Java + OpenCV |
 | **[GrapeLeafi](https://github.com/VineTurtle/GrapeLeafi)** | 靜態粉絲站 | HTML / CSS |
 
-> 其它實驗（VineToolbox、VinePlan、治世等）暫時保持私有。
+> 其它實驗（VineToolbox、VinePlan、VineSinitic 等）已歸入組織的私有倉庫。
 
 ## 🇬🇧 English
 
@@ -120,7 +120,7 @@ Product work lives in the [@VineTurtleStudio](https://github.com/VineTurtleStudi
 | **[Java-PDF-Scanner-Enhancer](https://github.com/VineTurtle/Java-PDF-Scanner-Enhancer)** | renders scanned PDFs page by page, with per-page-type enhancement | Java + OpenCV |
 | **[GrapeLeafi](https://github.com/VineTurtle/GrapeLeafi)** | static fan site | HTML / CSS |
 
-> Other experiments (VineToolbox, VinePlan, Zhishi, …) stay private for now.
+> Other experiments (VineToolbox, VinePlan, VineSinitic, …) live as private repositories in the organization.
 
 ## 🇯🇵 日本語
 
@@ -155,7 +155,7 @@ Product work lives in the [@VineTurtleStudio](https://github.com/VineTurtleStudi
 | **[Java-PDF-Scanner-Enhancer](https://github.com/VineTurtle/Java-PDF-Scanner-Enhancer)** | スキャン PDF をページ単位で画像化し、種別ごとに補正 | Java + OpenCV |
 | **[GrapeLeafi](https://github.com/VineTurtle/GrapeLeafi)** | 静的ファンサイト | HTML / CSS |
 
-> その他の実験（VineToolbox、VinePlan、治世 など）は当面非公開です。
+> その他の実験（VineToolbox、VinePlan、VineSinitic など）は組織の非公開リポジトリに移りました。
 
 ---
 
