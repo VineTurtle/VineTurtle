@@ -40,6 +40,10 @@
 | **[VineFlow](https://github.com/VineTurtleStudio/VineFlow)** | 项目管理，数据是 Markdown / YAML，局域网同步 | Tauri 2 + React |
 | **[VineUninstaller](https://github.com/VineTurtleStudio/VineUninstaller)** | Linux 应用卸载与残留清理（apt / flatpak / snap / docker） | Tauri 2 + Rust |
 | **[VinePlayer](https://github.com/VineTurtleStudio/VinePlayer)** | 基于 FFmpeg 的桌面媒体播放器 | Tauri 2 + Rust |
+| **[VineNode](https://github.com/VineTurtleStudio/VineNode)** | 本机常驻服务统一托管：Minecraft 服务器启停、终端与备份 | Rust + Tauri 2 |
+| **[VineDeck](https://github.com/VineTurtleStudio/VineDeck)** | 自托管的设备状态总览台：监控、历史曲线与告警 | Go |
+| **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine 系列产品介绍与下载入口（vine.grapeleafi.top） | Node.js + HTML / CSS / JS |
+| **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | 扫描件 / PDF / CBZ 逐页转图与自动扶正，为 OCR 准备页图 | Java |
 
 ### 个人小工具
 
@@ -75,6 +79,10 @@
 | **[VineFlow](https://github.com/VineTurtleStudio/VineFlow)** | 專案管理，資料是 Markdown / YAML，區域網路同步 | Tauri 2 + React |
 | **[VineUninstaller](https://github.com/VineTurtleStudio/VineUninstaller)** | Linux 軟體卸載與殘留清理（apt / flatpak / snap / docker） | Tauri 2 + Rust |
 | **[VinePlayer](https://github.com/VineTurtleStudio/VinePlayer)** | 基於 FFmpeg 的桌面媒體播放器 | Tauri 2 + Rust |
+| **[VineNode](https://github.com/VineTurtleStudio/VineNode)** | 本機常駐服務統一託管：Minecraft 伺服器啟停、終端與備份 | Rust + Tauri 2 |
+| **[VineDeck](https://github.com/VineTurtleStudio/VineDeck)** | 自託管的裝置狀態總覽台：監控、歷史曲線與告警 | Go |
+| **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine 系列產品介紹與下載入口（vine.grapeleafi.top） | Node.js + HTML / CSS / JS |
+| **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | 掃描件 / PDF / CBZ 逐頁轉圖與自動扶正，為 OCR 準備頁圖 | Java |
 
 ### 個人小工具
 
@@ -110,6 +118,10 @@ Product work lives in the [@VineTurtleStudio](https://github.com/VineTurtleStudi
 | **[VineFlow](https://github.com/VineTurtleStudio/VineFlow)** | project management on Markdown / YAML with LAN sync | Tauri 2 + React |
 | **[VineUninstaller](https://github.com/VineTurtleStudio/VineUninstaller)** | Linux uninstaller and leftover cleanup (apt / flatpak / snap / docker) | Tauri 2 + Rust |
 | **[VinePlayer](https://github.com/VineTurtleStudio/VinePlayer)** | FFmpeg-based desktop media player | Tauri 2 + Rust |
+| **[VineNode](https://github.com/VineTurtleStudio/VineNode)** | unified host for local services: Minecraft server control, terminal, backups | Rust + Tauri 2 |
+| **[VineDeck](https://github.com/VineTurtleStudio/VineDeck)** | self-hosted device dashboard: metrics, history charts, probes, alerts | Go |
+| **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | product site and download entry for the Vine line (vine.grapeleafi.top) | Node.js + HTML / CSS / JS |
+| **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | turns scans / PDFs / CBZs into deskewed grayscale page images for OCR | Java |
 
 ### Personal utilities
 
@@ -145,6 +157,10 @@ Product work lives in the [@VineTurtleStudio](https://github.com/VineTurtleStudi
 | **[VineFlow](https://github.com/VineTurtleStudio/VineFlow)** | Markdown / YAML ベースのプロジェクト管理、LAN 同期 | Tauri 2 + React |
 | **[VineUninstaller](https://github.com/VineTurtleStudio/VineUninstaller)** | Linux のアンインストーラと残骸削除（apt / flatpak / snap / docker） | Tauri 2 + Rust |
 | **[VinePlayer](https://github.com/VineTurtleStudio/VinePlayer)** | FFmpeg ベースのデスクトップメディアプレイヤー | Tauri 2 + Rust |
+| **[VineNode](https://github.com/VineTurtleStudio/VineNode)** | ローカル常駐サービスの統合管理：Minecraft サーバー起動停止、ターミナル、バックアップ | Rust + Tauri 2 |
+| **[VineDeck](https://github.com/VineTurtleStudio/VineDeck)** | セルフホスト型デバイス監視ダッシュボード：メトリクス、履歴、アラート | Go |
+| **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine シリーズの製品紹介とダウンロード入口（vine.grapeleafi.top） | Node.js + HTML / CSS / JS |
+| **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | スキャン / PDF / CBZ をページ画像に変換し自動傾き補正、OCR 用に整える | Java |
 
 ### 個人のユーティリティ
 
